@@ -1,0 +1,21 @@
+{
+  "name": "codex-orchestrator",
+  "displayName": "Codex CLI Orchestrator",
+  "version": "1.2.0",
+  "description": "Antigravity plugin that orchestrates OpenAI Codex CLI (GPT) for heavy coding, debugging, codebase research, and code review with an embedded live MCP App monitor and quota tracker.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "superchen061220",
+    "url": "https://github.com/superchen061220"
+  },
+  "homepage": "https://github.com/superchen061220/codex-orchestrator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/superchen061220/codex-orchestrator"
+  },
+  "suggestedPrompts": [
+    "把这个任务拆解后派给 Codex CLI 并行实现，最后帮我核验 diff",
+    "让 Codex CLI 深度排查当前项目的报错根因并给出修复",
+    "用 Codex CLI 审查当前未提交的改动并汇总关键问题"
+  ]
+}
